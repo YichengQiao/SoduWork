@@ -7,6 +7,8 @@
 websockets>=15
 # MIT: native OS certificate trust; 0.10.5 fixes concurrent verification.
 truststore==0.10.5
+# Planning uses HTTPX to resolve releases and verify the package index checksum.
+httpx==0.28.1
 # Windows terminals use pywinpty/ConPTY; Linux and macOS use the standard-library pty module.
 # Windows normally uses the packaged soduwork-runner.exe; this file supports Linux installation.
 pywinpty>=3.0; sys_platform == "win32"
